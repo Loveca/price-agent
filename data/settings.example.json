@@ -1,0 +1,18 @@
+{
+  "schedule": {
+    "mode": "interval",
+    "interval_minutes": 60,
+    "fixed_times": ["09:30", "12:00", "15:00"],
+    "enabled": true
+  },
+  "deepseek": {
+    "api_key": "",
+    "model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com"
+  },
+  "sources": {
+    "cls": true,
+    "eastmoney": true,
+    "sina": true
+  }
+}
